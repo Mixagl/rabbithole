@@ -53,7 +53,7 @@ export default function Header() {
 
           {/* Кнопка десктоп */}
           <a
-            href="https://wa.me/79990000000"
+            href="https://wa.me/79242428623"
             target="_blank"
             rel="noopener noreferrer"
             className="hidden md:inline-flex bg-brand-accent text-white px-6 py-3 rounded-full text-sm font-medium hover:scale-105 transition-transform"
@@ -107,7 +107,7 @@ export default function Header() {
         </nav>
 
         <a
-          href="https://wa.me/79990000000"
+          href="https://wa.me/79242428623"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-12 bg-brand-accent text-white px-8 py-4 rounded-full text-lg font-medium"

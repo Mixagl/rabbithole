@@ -32,7 +32,7 @@ export default function CTA() {
             </p>
 
             <a
-              href="https://wa.me/79990000000?text=Здравствуйте!%20Хочу%20узнать%20свободные%20даты%20в%20Кролик%20Холл"
+              href="https://wa.me/79242428623?text=Здравствуйте!%20Хочу%20узнать%20свободные%20даты%20в%20Кролик%20Холл"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-brand-accent text-white px-8 py-4 rounded-full font-medium hover:scale-105 transition-transform"

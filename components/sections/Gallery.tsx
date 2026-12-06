@@ -1,14 +1,13 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
+import Image from "next/image"; // <-- 1. Добавили импорт Image
 
 export default function Gallery() {
   const images = [
-    { src: "/images/gallery-1.jpg", alt: "Сцена в Кролик Холл" },
-    { src: "/images/gallery-2.jpg", alt: "Игровая зона с горкой" },
-    { src: "/images/gallery-3.jpg", alt: "Выпускной в Кролик Холл" },
-    { src: "/images/gallery-4.jpg", alt: "Фотозона" },
-    { src: "/images/gallery-5.jpg", alt: "Праздничный стол" },
+    { src: "/images/slider1.png", alt: "Сцена в Кролик Холл" },
+    { src: "/images/slider2.png", alt: "Игровая зона с горкой" },
+    { src: "/images/slider3.png", alt: "Выпускной в Кролик Холл" },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -46,9 +45,7 @@ export default function Gallery() {
   }, []);
 
   return (
-    // 1. Секция строго в сетке (max-w-7xl, px-4 sm:px-6)
     <section className="w-full mb-16 md:mb-24" id="gallery">
-      {/* 2. Заголовок и описание — как в других секциях */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 md:mb-12">
         <h2 className="text-3xl md:text-5xl font-manrope font-extrabold">
           Загляните внутрь
@@ -58,9 +55,7 @@ export default function Gallery() {
         </p>
       </div>
 
-      {/* 3. Обертка слайдера: w-full, relative, overflow-hidden, фиксированная высота */}
       <div className="relative group w-full rounded-3xl overflow-hidden bg-brand-sand h-[40vh] sm:h-[50vh] md:h-[65vh]">
-        {/* Лента слайдов */}
         <div
           className="flex h-full w-full transition-transform duration-500 ease-out"
           style={{ transform: `translateX(-${currentIndex * 100}%)` }}
@@ -70,10 +65,15 @@ export default function Gallery() {
         >
           {images.map((img, index) => (
             <div key={index} className="w-full h-full shrink-0 relative">
-              {/* Заглушка (потом заменишь на Image) */}
-              <div className="absolute inset-0 flex items-center justify-center text-brand-text/50 font-medium bg-brand-sand/50">
-                Фото {index + 1}: {img.alt}
-              </div>
+              {/* 2. Заменили заглушку на Image */}
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill // Заполняет весь родительский блок
+                className="object-cover" // Обрезает края, сохраняя пропорции
+                priority={index === 0} // Первую картинку грузим сразу
+                sizes="(max-width: 768px) 100vw, (max-width: 1200px) 100vw, 1200px"
+              />
             </div>
           ))}
         </div>

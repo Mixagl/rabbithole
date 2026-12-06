@@ -23,7 +23,7 @@ export default function Footer() {
               href="tel:+79990000000"
               className="text-white hover:text-brand-sand transition-colors font-medium text-lg w-fit"
             >
-              +7 (XXX) XXX-XX-XX
+              +7 (924) 242 86 23
             </a>
           </div>
 
@@ -76,7 +76,7 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="https://wa.me/79990000000"
+                  href="https://wa.me/79242428623"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/80 hover:text-white transition-colors text-sm flex items-center gap-2"
@@ -86,7 +86,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://t.me/username"
+                  href="https://t.me/krolik_holl_vl"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/80 hover:text-white transition-colors text-sm flex items-center gap-2"
@@ -96,7 +96,7 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://2gis.ru/vladivostok"
+                  href="https://2gis.ru/vladivostok/firm/70000001054575206?m=131.920327%2C43.164342%2F16"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-white/80 hover:text-white transition-colors text-sm flex items-center gap-2"
