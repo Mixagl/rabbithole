@@ -13,7 +13,7 @@ export default function CTA() {
   };
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-16 md:mb-24">
+    <section className="w-full mb-16 md:mb-24">
       <div className="bg-brand-white rounded-3xl p-8 md:p-16 shadow-sm border border-black/5 relative overflow-hidden">
         {/* Декоративный фон */}
         <div className="absolute top-0 right-0 w-64 h-64 bg-brand-sand/30 rounded-full blur-3xl -translate-y-1/2 translate-x-1/3"></div>

@@ -47,7 +47,7 @@ export default function Gallery() {
 
   return (
     // 1. Секция строго в сетке (max-w-7xl, px-4 sm:px-6)
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-16 md:mb-24">
+    <section className="w-full mb-16 md:mb-24">
       {/* 2. Заголовок и описание — как в других секциях */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 md:mb-12">
         <h2 className="text-3xl md:text-5xl font-manrope font-extrabold">

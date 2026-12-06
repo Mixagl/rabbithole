@@ -1,6 +1,6 @@
 export default function Hero() {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 mt-4 md:mt-12">
+    <section className="w-full mt-4 md:mt-12 mb-10 md:mb-16">
       {/* Верхняя часть: заголовок и подзаголовок */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 md:gap-6 mb-6 md:mb-16">
         <h1 className="text-[clamp(2rem,9vw,8rem)] leading-[0.9] uppercase font-manrope font-extrabold tracking-tighter break-words">

@@ -1,6 +1,6 @@
 export default function Philosophy() {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-16 md:mb-24">
+    <section className="w-full mb-16 md:mb-24">
       <div className="font-manrope text-2xl sm:text-3xl md:text-4xl font-medium leading-snug">
         Вы отдохнёте, а мы создадим{" "}
         <span className="text-brand-accent">атмосферу</span> и позаботимся о

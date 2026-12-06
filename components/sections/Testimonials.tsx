@@ -15,7 +15,7 @@ export default function Testimonials() {
   ];
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-16 md:mb-24">
+    <section className="w-full mb-16 md:mb-24">
       {/* Заголовок и рейтинг */}
       <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8 md:mb-12 border-b border-black/10 pb-8">
         <div>

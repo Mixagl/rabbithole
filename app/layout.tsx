@@ -26,9 +26,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ru" className={`${inter.variable} ${manrope.variable}`}>
-      <body className="antialiased">
+      <body className="antialiased min-h-screen flex flex-col bg-brand-bg">
         <Header />
-        <main className="min-h-screen flex flex-col">{children}</main>
+
+        {/* Обертка для контента: центрирует всё внутри */}
+        <main className="flex-grow w-full">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 w-full">
+            {children}
+          </div>
+        </main>
+
         <Footer />
       </body>
     </html>

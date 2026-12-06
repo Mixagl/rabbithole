@@ -7,7 +7,7 @@ export default function TrustBar() {
   ];
 
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 md:py-16 border-b border-black/10 mb-10 md:mb-16">
+    <section className="w-full py-10 md:py-16 border-b border-black/10 mb-10 md:mb-16">
       <div className="grid grid-cols-2 md:grid-cols-4 gap-y-8 gap-x-4 md:gap-8">
         {stats.map((stat, i) => (
           <div key={i} className="flex flex-col">

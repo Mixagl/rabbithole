@@ -2,8 +2,8 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-brand-text text-white pt-20 pb-10 rounded-t-3xl mt-20">
-      <div className="max-w-7xl mx-auto px-6">
+    <footer className="bg-brand-text text-white pt-20 pb-10 rounded-t-3xl mt-20 w-full">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-16 mb-16">
           {/* Колонка 1: Лого и контакты */}
           <div className="flex flex-col">

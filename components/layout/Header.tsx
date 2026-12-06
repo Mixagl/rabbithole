@@ -10,91 +10,93 @@ export default function Header() {
 
   return (
     <>
-      <header className="py-6 md:py-8 flex justify-between items-center max-w-7xl mx-auto px-6 relative z-50 bg-brand-bg">
-        <Link
-          href="/"
-          className="font-manrope font-extrabold text-xl md:text-2xl uppercase tracking-widest z-50"
-        >
-          Rabbit Hole®
-        </Link>
+      <header className="w-full bg-brand-bg">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 md:py-8 flex justify-between items-center">
+          <Link
+            href="/"
+            className="font-manrope font-extrabold text-xl md:text-2xl uppercase tracking-widest z-50"
+          >
+            Rabbit Hole®
+          </Link>
 
-        {/* Десктопная навигация */}
-        <nav className="hidden md:flex gap-8 text-sm font-medium text-brand-muted">
-          <Link
-            href="#space"
-            className="hover:text-brand-text transition-colors"
-          >
-            Пространство
-          </Link>
-          <Link
-            href="#rent"
-            className="hover:text-brand-text transition-colors"
-          >
-            Аренда
-          </Link>
-          <Link
-            href="#events"
-            className="hover:text-brand-text transition-colors"
-          >
-            Праздники
-          </Link>
-          <Link
-            href="#contacts"
-            className="hover:text-brand-text transition-colors"
-          >
-            Контакты
-          </Link>
-        </nav>
-
-        {/* Кнопка десктоп */}
-        <a
-          href="https://wa.me/79990000000"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="hidden md:inline-flex bg-brand-accent text-white px-6 py-3 rounded-full text-sm font-medium hover:scale-105 transition-transform"
-        >
-          Проверить дату
-        </a>
-
-        {/* Бургер для мобильных */}
-        <button
-          onClick={toggleMenu}
-          className="md:hidden z-50 p-2 text-brand-text"
-          aria-label="Toggle menu"
-        >
-          {isMenuOpen ? (
-            // Иконка крестика
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
+          {/* Десктопная навигация */}
+          <nav className="hidden md:flex gap-8 text-sm font-medium text-brand-muted">
+            <Link
+              href="#space"
+              className="hover:text-brand-text transition-colors"
             >
-              <line x1="18" y1="6" x2="6" y2="18"></line>
-              <line x1="6" y1="6" x2="18" y2="18"></line>
-            </svg>
-          ) : (
-            // Иконка бургера
-            <svg
-              width="24"
-              height="24"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
+              Пространство
+            </Link>
+            <Link
+              href="#rent"
+              className="hover:text-brand-text transition-colors"
             >
-              <line x1="3" y1="12" x2="21" y2="12"></line>
-              <line x1="3" y1="6" x2="21" y2="6"></line>
-              <line x1="3" y1="18" x2="21" y2="18"></line>
-            </svg>
-          )}
-        </button>
+              Аренда
+            </Link>
+            <Link
+              href="#events"
+              className="hover:text-brand-text transition-colors"
+            >
+              Праздники
+            </Link>
+            <Link
+              href="#contacts"
+              className="hover:text-brand-text transition-colors"
+            >
+              Контакты
+            </Link>
+          </nav>
+
+          {/* Кнопка десктоп */}
+          <a
+            href="https://wa.me/79990000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden md:inline-flex bg-brand-accent text-white px-6 py-3 rounded-full text-sm font-medium hover:scale-105 transition-transform"
+          >
+            Проверить дату
+          </a>
+
+          {/* Бургер для мобильных */}
+          <button
+            onClick={toggleMenu}
+            className="md:hidden z-50 p-2 text-brand-text"
+            aria-label="Toggle menu"
+          >
+            {isMenuOpen ? (
+              // Иконка крестика
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            ) : (
+              // Иконка бургера
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+            )}
+          </button>
+        </div>
       </header>
 
       {/* Мобильное меню (оверлей) */}
