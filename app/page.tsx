@@ -1,3 +1,4 @@
+import CTA from "@/components/sections/CTA";
 import Hero from "@/components/sections/Hero";
 import Packages from "@/components/sections/Packages";
 import Philosophy from "@/components/sections/Philosophy";
@@ -12,6 +13,7 @@ export default function Home() {
       <Philosophy />
       <Packages />
       <Testimonials />
+      <CTA />
     </>
   );
 }
