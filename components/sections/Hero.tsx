@@ -21,7 +21,7 @@ export default function Hero() {
       {/* Большое изображение */}
       <div className="w-full h-[40vh] sm:h-[50vh] md:h-[65vh] rounded-2xl md:rounded-3xl overflow-hidden relative group">
         {/* Заглушка вместо фото */}
-        <div className="absolute inset-0 bg-gradient-to-br from-[#A1B5A9] to-[#4A7A62] transition-transform duration-700 group-hover:scale-105"></div>
+        <div className="absolute inset-0 bg-gradient-to-br from-brand-sand to-brand-accent/80 transition-transform duration-700 group-hover:scale-105"></div>
 
         {/* Плашка на фото */}
         <div className="absolute bottom-3 left-3 md:bottom-10 md:left-10 bg-white/20 backdrop-blur-md border border-white/30 text-white px-2.5 py-1 md:px-4 md:py-2 rounded-full text-[10px] md:text-sm font-medium">

@@ -1,52 +1,61 @@
-export default function Services() {
-  const services = [
+// components/Packages.tsx
+import Image from "next/image";
+
+export default function Packages() {
+  const packages = [
     {
-      title: "Аренда зала",
-      price: "от 4 000 ₽ / час",
-      description: "Пространство 150 м² для вашего мероприятия",
+      title: "Пакет «Праздник»",
+      price: "21 000 ₽",
+      image: "/images/prazdnik.jpg", // Сюда положишь афишу
+      features: ["3 часа аренды", "Аниматор 1 час", "Сервировка стола"],
     },
     {
-      title: "День рождения",
-      price: "под ключ",
-      description: "Организация праздника от идеи до воплощения",
+      title: "Пакет «Большой праздник»",
+      price: "29 000 ₽",
+      image: "/images/bolshoy-prazdnik.jpg",
+      features: ["3 часа аренды", "Фотограф 1 час", "15 шаров"],
     },
     {
-      title: "Выпускной 2026",
-      price: "узнать стоимость",
-      description: "Яркое завершение учебного года",
+      title: "Пакет «Вечеринка»",
+      price: "34 000 ₽",
+      image: "/images/vecherinka.jpg",
+      features: ["3 часа аренды", "Фотозона", "Караоке и PS4"],
     },
   ];
 
   return (
     <section className="max-w-7xl mx-auto px-4 sm:px-6 mb-16 md:mb-24">
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-6">
-        {services.map((service, i) => (
+      <h2 className="text-3xl md:text-5xl font-manrope font-extrabold mb-8 md:mb-12">
+        Готовые пакеты
+      </h2>
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {packages.map((pkg, i) => (
           <div
             key={i}
-            className="bg-brand-white rounded-2xl md:rounded-3xl p-6 md:p-10 flex flex-col justify-between min-h-[220px] md:min-h-[280px] transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-black/5 cursor-pointer group"
+            className="bg-brand-white rounded-3xl overflow-hidden group hover:-translate-y-2 transition-transform duration-300 shadow-sm hover:shadow-xl"
           >
-            <div>
-              <h3 className="text-xl md:text-2xl font-manrope font-bold mb-2 md:mb-4 group-hover:text-brand-accent transition-colors">
-                {service.title}
-              </h3>
-              <p className="text-brand-muted text-xs md:text-sm leading-relaxed">
-                {service.description}
-              </p>
+            {/* Картинка пакета */}
+            <div className="relative h-64 w-full bg-brand-sand">
+              {/* <Image src={pkg.image} alt={pkg.title} fill className="object-cover" /> */}
+              <div className="absolute inset-0 flex items-center justify-center text-brand-muted">
+                Фото пакета
+              </div>
             </div>
 
-            <div className="text-xs md:text-sm text-brand-muted mt-6 md:mt-auto">
-              {service.price.includes("₽") ? (
-                <>
-                  от{" "}
-                  <strong className="text-brand-text text-base md:text-lg font-manrope">
-                    {service.price.replace("от ", "")}
-                  </strong>
-                </>
-              ) : (
-                <span className="font-medium text-brand-text">
-                  {service.price}
-                </span>
-              )}
+            <div className="p-6">
+              <h3 className="text-xl font-manrope font-bold mb-2">
+                {pkg.title}
+              </h3>
+              <p className="text-brand-accent font-bold text-2xl mb-4">
+                {pkg.price}
+              </p>
+              <ul className="space-y-2 text-sm text-brand-muted">
+                {pkg.features.map((feature, j) => (
+                  <li key={j} className="flex items-center gap-2">
+                    <span className="text-brand-accent">✓</span> {feature}
+                  </li>
+                ))}
+              </ul>
             </div>
           </div>
         ))}

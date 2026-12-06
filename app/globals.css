@@ -1,15 +1,14 @@
 @import "tailwindcss";
 
 @theme {
-  /* Цвета */
-  --color-brand-bg: #f7f5f0;
-  --color-brand-text: #1a1a1a;
-  --color-brand-muted: #6b6b6b;
-  --color-brand-accent: #1e4d3b;
-  --color-brand-sand: #d9c5a0;
+  /* Цвета под бренд Кролик Холл */
+  --color-brand-bg: #f8f5f0; /* Светло-кремовый */
+  --color-brand-text: #1c2331; /* Тёмно-синий, почти чёрный */
+  --color-brand-muted: #6b7280; /* Серый для текста */
+  --color-brand-accent: #e85d28; /* Их фирменный оранжевый */
+  --color-brand-sand: #f4d8c6; /* Песочный/розовый для фонов */
   --color-brand-white: #ffffff;
 
-  /* Шрифты */
   --font-manrope: var(--font-manrope);
   --font-inter: var(--font-inter);
 }
