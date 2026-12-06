@@ -1,12 +1,21 @@
 "use client";
 
-import { useState } from "react";
 import Link from "next/link";
+import { Menu, X } from "lucide-react";
+import { useState } from "react";
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-
   const toggleMenu = () => setIsMenuOpen(!isMenuOpen);
+
+  // Единый массив ссылок, чтобы не дублировать код для десктопа и мобилки
+  const navLinks = [
+    { label: "Галерея", href: "#gallery" },
+    { label: "Пакеты", href: "#packages" },
+    { label: "Отзывы", href: "#testimonials" },
+    { label: "Аренда", href: "/arenda" },
+    { label: "Контакты", href: "#contacts" },
+  ];
 
   return (
     <>
@@ -21,30 +30,25 @@ export default function Header() {
 
           {/* Десктопная навигация */}
           <nav className="hidden md:flex gap-8 text-sm font-medium text-brand-muted">
-            <Link
-              href="#space"
-              className="hover:text-brand-text transition-colors"
-            >
-              Пространство
-            </Link>
-            <Link
-              href="#rent"
-              className="hover:text-brand-text transition-colors"
-            >
-              Аренда
-            </Link>
-            <Link
-              href="#events"
-              className="hover:text-brand-text transition-colors"
-            >
-              Праздники
-            </Link>
-            <Link
-              href="#contacts"
-              className="hover:text-brand-text transition-colors"
-            >
-              Контакты
-            </Link>
+            {navLinks.map((link) =>
+              link.href.startsWith("/") ? (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className="hover:text-brand-text transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ) : (
+                <a
+                  key={link.label}
+                  href={link.href}
+                  className="hover:text-brand-text transition-colors"
+                >
+                  {link.label}
+                </a>
+              ),
+            )}
           </nav>
 
           {/* Кнопка десктоп */}
@@ -64,36 +68,9 @@ export default function Header() {
             aria-label="Toggle menu"
           >
             {isMenuOpen ? (
-              // Иконка крестика
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <line x1="18" y1="6" x2="6" y2="18"></line>
-                <line x1="6" y1="6" x2="18" y2="18"></line>
-              </svg>
+              <X className="w-6 h-6" />
             ) : (
-              // Иконка бургера
-              <svg
-                width="24"
-                height="24"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <line x1="3" y1="12" x2="21" y2="12"></line>
-                <line x1="3" y1="6" x2="21" y2="6"></line>
-                <line x1="3" y1="18" x2="21" y2="18"></line>
-              </svg>
+              <Menu className="w-6 h-6" />
             )}
           </button>
         </div>
@@ -106,34 +83,27 @@ export default function Header() {
         }`}
       >
         <nav className="flex flex-col gap-8 text-2xl font-manrope font-bold text-center">
-          <Link
-            href="#space"
-            onClick={toggleMenu}
-            className="hover:text-brand-accent transition-colors"
-          >
-            Пространство
-          </Link>
-          <Link
-            href="#rent"
-            onClick={toggleMenu}
-            className="hover:text-brand-accent transition-colors"
-          >
-            Аренда
-          </Link>
-          <Link
-            href="#events"
-            onClick={toggleMenu}
-            className="hover:text-brand-accent transition-colors"
-          >
-            Праздники
-          </Link>
-          <Link
-            href="#contacts"
-            onClick={toggleMenu}
-            className="hover:text-brand-accent transition-colors"
-          >
-            Контакты
-          </Link>
+          {navLinks.map((link) =>
+            link.href.startsWith("/") ? (
+              <Link
+                key={link.label}
+                href={link.href}
+                onClick={toggleMenu}
+                className="hover:text-brand-accent transition-colors"
+              >
+                {link.label}
+              </Link>
+            ) : (
+              <a
+                key={link.label}
+                href={link.href}
+                onClick={toggleMenu}
+                className="hover:text-brand-accent transition-colors"
+              >
+                {link.label}
+              </a>
+            ),
+          )}
         </nav>
 
         <a
