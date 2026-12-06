@@ -1,4 +1,5 @@
 import Hero from "@/components/sections/Hero";
+import Philosophy from "@/components/sections/Philosophy";
 import TrustBar from "@/components/sections/TrustBar";
 
 export default function Home() {
@@ -6,6 +7,7 @@ export default function Home() {
     <>
       <Hero />
       <TrustBar />
+      <Philosophy />
     </>
   );
 }
